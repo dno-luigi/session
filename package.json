@@ -1,0 +1,20 @@
+{
+  "name": "cf_ai_chat_assistant",
+  "version": "1.0.0",
+  "description": "AI-powered chat assistant with memory using Cloudflare Workers AI, Durable Objects, and Pages",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "pages:dev": "wrangler pages dev public --binding AI=ai --binding CHAT_MEMORY=chat_memory",
+    "pages:deploy": "wrangler pages deploy public"
+  },
+  "keywords": ["cloudflare", "workers", "ai", "chat", "durable-objects"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "wrangler": "^3.94.0"
+  }
+}
+
